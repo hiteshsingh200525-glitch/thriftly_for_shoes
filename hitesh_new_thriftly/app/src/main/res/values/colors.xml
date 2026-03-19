@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand color -->
+    <color name="colorPrimary">#1A237E</color>     <!-- Deep Indigo -->
+    <color name="colorPrimaryDark">#0D1257</color>
+    <color name="colorSecondary">#FF6F00</color>   <!-- Amber accent -->
+    <color name="colorError">#D32F2F</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1C1C1E</color>
+    <color name="textSecondary">#6D6D72</color>
+
+    <!-- Navigation highlight -->
+    <color name="nav_item_selected">#1A237E</color>
+    <color name="nav_item_unselected">#9E9E9E</color>
+
+    <!-- Order status badges -->
+    <color name="status_placed">#FF6F00</color>
+    <color name="status_completed">#2E7D32</color>
+</resources>

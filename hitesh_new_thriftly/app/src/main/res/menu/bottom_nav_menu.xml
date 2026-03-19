@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation menu items -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:title="@string/home"
+        android:icon="@android:drawable/ic_menu_gallery" />
+    <item
+        android:id="@+id/nav_sell"
+        android:title="@string/sell"
+        android:icon="@android:drawable/ic_input_add" />
+    <item
+        android:id="@+id/nav_orders"
+        android:title="@string/orders"
+        android:icon="@android:drawable/ic_menu_agenda" />
+    <item
+        android:id="@+id/nav_profile"
+        android:title="@string/profile"
+        android:icon="@android:drawable/ic_menu_myplaces" />
+</menu>
